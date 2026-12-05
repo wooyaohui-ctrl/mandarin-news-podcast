@@ -1,0 +1,7 @@
+# Python packages (create a venv:  python3 -m venv venv && venv/bin/pip install -r requirements.txt)
+# System tools also needed: ffmpeg, ffprobe, curl, git; optionally the `codex` CLI and `gh`.
+edge-tts
+requests
+Pillow
+feedparser
+trafilatura

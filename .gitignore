@@ -1,0 +1,20 @@
+# secrets and local config
+.env
+*.key
+*.pem
+secrets/
+# runtime output
+work/
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.mp3
+*.mp4
+*.wav
+*.log
+status.json
+rss_state.json
+rss_site/
+*.bak*
+.DS_Store
